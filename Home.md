@@ -9,8 +9,10 @@ Because BioHackathon in Japan is hosted by the Database Center for Life Science,
 * Integrated use of databases in life sciences
   * Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, biochemical, diseases, and literature data.
   * Metagenome analysis and automated annotation of the microbiome include quality assessment, gene annotation, pathway finding, and prediction of growth medium.
+* Past BioHackathon projects with potential developmental outcomes
+  * blah blah blah ...
 * Collaborative research
-  * Compilation of algorithm, database, infrastructure, workflow, and analysis for writing a scientific paper.
+  * Compilation of algorithm, database, infrastructure, workflow, and analysis to support writing of a scientific paper based on integrated data.
 
 
 
