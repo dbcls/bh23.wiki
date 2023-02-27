@@ -30,6 +30,22 @@ Because BioHackathon in Japan is hosted by the Database Center for Life Science,
 Our ultimate goal is to support writing of a scientific paper for the selected biological interest.
 
 
+## Important dates
+
+* Submission deadline:
+  * Travel support (end of March)
+  * w/o travel support (end of April)
+
+## Venue
+
+## Schedule
+
+## Communication
+
+- Slack
+- Mailing list
+
+## Organizers
 
 
 
