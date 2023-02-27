@@ -4,7 +4,7 @@ Welcome to the bh23 wiki!
 
 In recent years, we have called for proposals for candidate participants of BioHackathons (which has been good so far). However, to accelerate collaboration among groups at the BioHackathon meeting, we plan to start a new participation scheme.
 
-Because BioHackathon in Japan is hosted by the Database Center for Life Science, we prioritize research projects mainly focusing on the integrated use of databases in life sciences. To achieve this goal, we ask participants to choose your biological interests and your expertise in combination listed below:
+Because BioHackathon in Japan is hosted by the Database Center for Life Science, we prioritize research projects mainly focusing on the integrated use of databases in life sciences. To achieve this goal, we ask participants to choose your biological interest and your technical expertise in combination listed below:
 
 * Biological interest:
   * [B1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, biochemical, diseases, and literature data.
@@ -18,7 +18,7 @@ Because BioHackathon in Japan is hosted by the Database Center for Life Science,
   * [T4] workflow
   * [T5] analysis
 
-to support writing of a scientific paper based on integrated data.
+Our ultimate goal is to support writing of a scientific paper for the selected biological interest.
 
 
 
