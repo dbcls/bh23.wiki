@@ -33,7 +33,7 @@ Our ultimate goal is to support writing of a scientific paper for the selected b
 ## Important dates
 
 * Submission deadline:
-  * Travel support (end of March)
+  * w/ Travel support (end of March)
   * w/o travel support (end of April)
 
 ## Venue
