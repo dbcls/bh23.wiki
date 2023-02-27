@@ -7,11 +7,13 @@ In recent years, we have called for proposals for candidate participants of BioH
 Because BioHackathon in Japan is hosted by the Database Center for Life Science, we prioritize research projects mainly focusing on the integrated use of databases in life sciences. 
 
 
-```
-To achieve this goal, we ask participants to choose your biological interest and your technical expertise in combination listed below:
----
-To focus the participants' efforts to enable a great collaboration in a short period, the BH need to avoid dispersing the BioHackathon topics. Therefore, all BioHackathon participants were asked to select their interests and strengths from the Biological interest and the Technical aspect below. Select each one and indicate how you can contribute to the community and how you can collaborate with other participants.
-```
+
+> To achieve this goal, we ask participants to choose your biological interest and your technical expertise in combination listed below:
+
+> To focus the participants' efforts to enable a great collaboration in a short period, the BH need to avoid dispersing the BioHackathon topics. Therefore, all BioHackathon participants were asked to select their interests and strengths from the Biological interest and the Technical aspect below. Select each one and indicate how you can contribute to the community and how you can collaborate with other participants.
+
+
+
 
 * Biological interest:
   * [B1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, biochemical, diseases, and literature data.
