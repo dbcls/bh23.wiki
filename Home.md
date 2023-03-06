@@ -4,9 +4,12 @@ Welcome to the bh23 wiki!
 
 We have called for proposals for hacking topics with fewer limitations for our previous BioHackathons (which have worked well so far). However, because BioHackathon in Japan is an event hosted by the Database Center for Life Science, we aim to prioritize research topics that focus on the integrated use of databases in life sciences. Therefore, we plan to start a new participation scheme to accelerate collaboration among the groups in this year's BioHackathon.
 
-To make the event more collaborative for all participants within a short period, we will limit the number of hacking topics. Therefore, all those who aim to join the event were asked to select "research topics" and "technical aspects" from the list to indicate how they can contribute and collaborate with other participants.
+To make the event more collaborative for all participants within a short period, we will limit the number of hacking topics. Therefore, all those who aim to join the event were asked to select "Research interests" and "Technical aspects" from the list to indicate how they can contribute and collaborate with other participants.
 
-The selected participants will be offered each of the following: (a) full financial support, including travel and accommodation; (b) partial financial support, accommodation at the hackathon venue; and (c) invitation to participate (no financial support). Every participant, regardless of their role or type of participation, is required to submit a proposal. Only those who are selected by the proposal or invited by the organizers are allowed to participate in the event.
+The selected participants will be offered each of the following: (a) full financial support, including travel and accommodation; (b) partial financial support, accommodation at the hackathon venue; and (c) invitation to participate (no financial support). Every participant, regardless of their role or type of participation, is required to submit a proposal. Only those who are selected by the proposal or directly invited by the organizers are allowed to participate in the event.
+
+
+
 
 * Biological interest:
   * [B1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, biochemical, diseases, and literature data.
