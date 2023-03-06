@@ -26,6 +26,8 @@ The selected participants will be offered each of the following: (a) full financ
 
 We also ask you to write your abstract with no more than 500 characters. In your abstract, please describe how you plan to contribute by indicating "Research interest" and explain your expertise chosen from the "Technical aspect".
 
+Submit your proposal from [here]()
+
 ## Important dates
 
 - Submission deadline:
