@@ -8,41 +8,29 @@ To make the event more collaborative for all participants within a short period,
 
 The selected participants will be offered each of the following: (a) full financial support, including travel and accommodation; (b) partial financial support, accommodation at the hackathon venue; and (c) invitation to participate (no financial support). Every participant, regardless of their role or type of participation, is required to submit a proposal. Only those who are selected by the proposal or directly invited by the organizers are allowed to participate in the event.
 
+### Research interest
 
+- [R1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, and biochemical data.
+- [R2] Automated data analysis of microorganisms including phylogenetic composition, gene annotation, pathway, and growth condition.
+- [R3] Data-driven interdisciplinary studies in public health, environmental, agriculture, food, energy, and other fields.
+- [R4] Improving knowledge discovery and biological analysis of knowledge graphs and literature.
 
+### Technical aspects
 
-* Biological interest:
-  * [B1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structure, biochemical, diseases, and literature data.
-  * [B2] Metagenome analysis and automated annotation of the microbiome include quality assessment, gene annotation, pathway finding, and prediction of growth medium.
-  * [B3] Past BioHackathon projects with potential developmental outcomes
-    * blah blah blah ...
-* Technical aspect:
-  * [T1] algorithm
-  * [T2] database
-  * [T3] infrastructure
-  * [T4] workflow
-  * [T5] analysis
+- [T1] Data
+- [T2] Algorithm
+- [T3] Analysis
+- [T4] Tool
+- [T5] Application
+- [T6] Workflow
 
-Our ultimate goal is to support writing of a scientific paper for the selected biological interest.
-
+We also ask you to write your abstract with no more than 500 characters. In your abstract, please describe how you plan to contribute by indicating "Research interest" and explain your expertise chosen from the "Technical aspect".
 
 ## Important dates
 
-* Submission deadline:
-  * w/ Travel support (end of March)
-  * w/o travel support (end of April)
-
-## Venue
-
-## Schedule
-
-## Communication
-
-- Slack
-- Mailing list
-
-## Organizers
-
+- Submission deadline:
+  - w/ Travel support (end of March)
+  - w/o travel support (end of April)
 
 
 
