@@ -3,15 +3,16 @@
 - Sat, 24th June
   - Arrival to Kagawa, Japan
 - Sun, 25th June
-  -  Warm-up session at the [Kagawa International Conference Hall](https://goo.gl/maps/FsFJxqnD2y2ujxPw5), Takamatsu, Kagawa, Japan
+  -  Workshop at the [Kagawa International Conference Hall](https://www.symboltower.com/en/)
     - 9:00 Registration opens
-    - 10:00-16:00 Warm-up session
-      - Form hacking groups and set a goal for the week by assembling the ideas. Participants are asked to help the shared objectives with their expertise, either or both biological and technical skills and experiences.
+    - 10:00-16:00 Talks & Warm-up session
+      - Talks on essential information and sharing state-of-the-art technologies
+      - Warm-up session to form hacking groups and set a goal for each group by assembling the ideas
     - 17:00 move to the BioHackathon venue in Shodoshima island by ferry
 - Mon, 26th June - Fri, 30th June
-  - Hackathon at the [Olivean Shodoshima](https://olivean.com/), Shodoshima island, Kagawa, Japan
+  - Hackathon at the [Olivean Shodoshima](https://olivean.com/en/)
   - 9:00 - 19:00 Hackathon
 - Sat, 1st July
-  - Writethon (BioHackrXiv-thon) at the [Olivean Shodoshima](https://olivean.com/), Shodoshima island, Kagawa, Japan
+  - BioHackrXiv-thon (summary write up) at the [Olivean Shodoshima](https://olivean.com/en/)
   - 09:00-12:00 Write up a preprint paper
 
