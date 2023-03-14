@@ -14,5 +14,5 @@
   - 9:00 - 19:00 Hackathon
 - Sat, 1st July
   - BioHackrXiv-thon (summary write up) at the [Olivean Shodoshima](https://olivean.com/en/)
-  - 09:00-12:00 Write up a preprint paper
+  - 09:00-12:00 Write up preprint papers
 
