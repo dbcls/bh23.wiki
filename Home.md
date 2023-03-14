@@ -1,7 +1,5 @@
 Welcome to the bh23 wiki!
 
-Welcome to the BioHackathon 2019 Wiki!
-
 ## Quick link
 
 - Communication
