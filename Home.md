@@ -12,6 +12,6 @@ Welcome to the bh23 wiki!
 
 ## Projects
 
-- BH23 projects(Projects)
+- BH23 [projects](Projects)
 
 
