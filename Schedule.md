@@ -9,9 +9,9 @@
       - Form hacking groups and set a goal for the week by assembling the ideas. Participants are asked to help the shared objectives with their expertise, either or both biological and technical skills and experiences.
     - 17:00 move to the BioHackathon venue in Shodoshima island by ferry
 - Mon, 26th June - Fri, 30th June
-  - Hackathon at the [Olivean Shodoshima](https://olivean.com/), Shodoshima Island, Kagawa, Japan
+  - Hackathon at the [Olivean Shodoshima](https://olivean.com/), Shodoshima island, Kagawa, Japan
   - 9:00 - 19:00 Hackathon
 - Sat, 1st July
-  - Writethon (BioHackrXiv-thon) at the [Olivean Shodoshima](https://olivean.com/), Shodoshima Island, Kagawa, Japan
+  - Writethon (BioHackrXiv-thon) at the [Olivean Shodoshima](https://olivean.com/), Shodoshima island, Kagawa, Japan
   - 09:00-12:00 Write up a preprint paper
 
