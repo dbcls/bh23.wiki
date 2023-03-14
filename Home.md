@@ -4,7 +4,7 @@ Welcome to the bh23 wiki!
 
 - Communication
   - Organizers will make announcements on the [BioHackathon mailing list](http://groups.google.com/group/biohackathon). **Sign up right now if you haven't!**
-  - Join the [BH23 Slack workspace](https://bh23.slack.com) via [click to sign up](TBA)
+  - Join the [BH23 Slack workspace](https://bh23.slack.com) via `click to sign up` (in preparation)
 
 ## Schedule
 
