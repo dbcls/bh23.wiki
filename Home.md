@@ -15,8 +15,9 @@ Welcome to the BioHackathon 2019 Wiki!
 - Sun, 25th June
   -  Warm-up session at the [Kagawa International Conference Hall](https://goo.gl/maps/FsFJxqnD2y2ujxPw5), Takamatsu, Kagawa, Japan
     - 9:00 Registration opens
-    - 10:00-18:00 Warm-up session
+    - 10:00-16:00 Warm-up session
       - Form hacking groups and set a goal for the week by assembling the ideas. Participants are asked to help the shared objectives with their expertise, either or both biological and technical skills and experiences.
+    - 17:00 move to Shodoshima island by ferry
 - Mon, 26th June - Fri, 30th June
   - Hackathon at the [Olivean Shodoshima](https://olivean.com/), Shodoshima Island, Kagawa, Japan
   - 9:00 - 19:00 Hackathon
