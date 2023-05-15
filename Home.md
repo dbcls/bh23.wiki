@@ -14,4 +14,9 @@ Welcome to the bh23 wiki!
 
 - BH23 [projects](Projects)
 
+## Participants
+
+- BH23 [participants](Participants)
+
+
 
