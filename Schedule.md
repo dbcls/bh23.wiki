@@ -5,10 +5,10 @@
 - Sun, 25th June
   -  Workshop at the [Kagawa International Conference Hall](https://www.symboltower.com/en/)
     - 9:00 Registration opens
-    - 10:00-16:00 Talks & Warm-up session
+    - 10:00-15:00 Talks & Warm-up session
       - Talks on essential information and sharing state-of-the-art technologies
       - Warm-up session to form hacking groups and set a goal for each group by assembling the ideas
-    - 17:00 move to the BioHackathon venue in Shodoshima island by ferry
+    - 15:30 move to the BioHackathon venue in Shodoshima island by ferry
 - Mon, 26th June - Fri, 30th June
   - Hackathon at the [Olivean Shodoshima](https://olivean.com/en/)
   - 9:00 - 19:00 Hackathon
