@@ -13,7 +13,7 @@
     - 19:00 - 21:00 Dinner
 - Mon, 26th June - Fri, 30th June
   - Hackathon at the [Olivean Shodoshima](https://olivean.com/en/)
-  - 7:00 - 9:30  Breakfast
+  - 7:00 - 9:00  Breakfast
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
   - 14:00 - 18:30 Hackathon
