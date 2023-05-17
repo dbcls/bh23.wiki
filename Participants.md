@@ -6,7 +6,7 @@
 | Akio Nagano | PENQE | 
 | Alberto Labarga | Barcelona Supercomputing Center (BSC), Spain | [LinkedIn](https://www.linkedin.com/in/albertolabarga/) |
 | Alex Pico | Gladstone Institutes, UCSF | [LinkedIn](https://www.linkedin.com/in/apico/) |
-| Andra Waagmeester | Micelio, Belgium | (https://scholia.toolforge.org/author/Q19845625) |
+| Andra Waagmeester | Micelio, Belgium | [SCHOLIA](https://scholia.toolforge.org/author/Q19845625) |
 | Anton Zhuravlev | PENQE Inc.co | 
 | Atsuko Yamaguchi | Tokyo City University | 
 | Cyril Pommier | INRAE | 
