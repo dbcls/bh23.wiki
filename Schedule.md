@@ -9,7 +9,7 @@
       - Talks on essential information and sharing state-of-the-art technologies
       - Warm-up session to form hacking groups and set a goal for each group by assembling the ideas
     - 15:30 move to the BioHackathon venue in Shodoshima island by bus and ferry
-    - 17:30 arrive at the at the [Olivean Shodoshima](https://olivean.com/en/)
+      - 17:30 arrive at the at the [Olivean Shodoshima](https://olivean.com/en/)
     - 19:00 - 21:00 Dinner
 - Mon, 26th June - Fri, 30th June
   - Hackathon at the [Olivean Shodoshima](https://olivean.com/en/)
