@@ -39,10 +39,10 @@
 | Masaaki Matsubara | The Noguchi Institute, Japan | 
 | Masaki Fukui | Sator, Inc., Japan | 
 | Mayumi Kamada | Kyoto University, Japan | 
-| Michael Robin Crusoe | ELIXIR Germany | (https://orcid.org/0000-0002-2961-9670) |
+| Michael Robin Crusoe | ELIXIR Germany | [ORCiD](https://orcid.org/0000-0002-2961-9670) |
 | Moses Njagi Mwaniki | University of Pisa (UniPi), Italy | [LinkedIn](https://www.linkedin.com/in/urbanslug/) |
 | Naoya Oishi | Dogrun Inc. | 
-| Nishad Thalhath | IMS, RIKEN | (https://orcid.org/0000-0001-9845-9714) |
+| Nishad Thalhath | IMS, RIKEN | [ORCiD](https://orcid.org/0000-0001-9845-9714) |
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS), Japan | 
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips, Canada | [LinkedIn](https://ca.linkedin.com/in/orion-buske) |
@@ -50,7 +50,7 @@
 | Robert Hoehndorf | King Abdullah University of Science and Technology (KAUST) | (https://cemse.kaust.edu.sa/cbrc/people/person/robert-hoehndorf) |
 | Rund Tawfiq | Computational Bioscience Research Center (CBRC), King Abdullah University of Science and Technology (KAUST), Saudi Arabia | [LinkedIn](https://sa.linkedin.com/in/rundtawfiq)|
  | Ryo NIWA | Kyoto University | 
- | Ryo Nozu | Hiroshima University, Japan | (https://researchmap.jp/rnz22?lang=en) |
+ | Ryo Nozu | Hiroshima University, Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
  | Satoshi Onoda | YOHAK LLC | 
  | Shin Kawano | Kitasato University, Japan | 
  | Shuichi Kawashima | DBCLS, Japan | 
@@ -63,11 +63,11 @@
  | Takeya Kasukawa | RIKEN IMS | 
  | Taro Kakuzaki | Sator Inc. | 
  | Tatsuya Kushida | RIKEN BioResource Research Center (BRC), Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184) |
- | Tazro Ohta | Institute for Advanced Academic Research, Chiba University | (https://github.com/inutano) |
+ | Tazro Ohta | Institute for Advanced Academic Research, Chiba University | [Github](https://github.com/inutano) |
  | Teemu Kataja | CSC - IT Center for Science (CSC), Finland | [LinkedIn](https://www.linkedin.com/in/teemu-kataja/) |
  | Terue Takatsuki | DBCLS,Japan | 
  | Thomas Liener | - | [LinkedIn](www.linkedin.com/in/thomas-liener) |
- | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | (https://researchmap.jp/ttanjo) )
+ | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [researchmap](https://researchmap.jp/ttanjo) )
  | Toshiaki Katayama | Database Center for Life Science (DBCLS), Japan | [LinkedIn](https://www.linkedin.com/in/toshiakikatayama/) |
  | Toyofumi Fujiwara | Database Center for Life Science (DBCLS), Japan | (https://pubcasefinder.dbcls.jp) |
  | Yasunori Yamamoto | Database Center for Life Science (DBCLS), Japan | [LinkedIn](https://www.linkedin.com/in/yasunoriyamamoto) |
