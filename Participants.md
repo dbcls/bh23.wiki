@@ -22,7 +22,7 @@
 | Hirokazu Chiba | Database Center for Life Science (DBCLS), Japan | 
 | Hiromasa Ono | Database Center for Life Science (DBCLS), Japan | [Github](https://github.com/hiromasaono) |
 | Hiromi Kanegae | NARO | [LinkedIn](https://jp.linkedin.com/in/hkanegae) |
-| Hiroshi Mori | National Institute of Genetics | (https://www.genome.id) )
+| Hiroshi Mori | National Institute of Genetics | (https://www.genome.id) |
 | Hirotaka Suetake | Sator, Inc. | 
 | Issaku Yamada | The Noguchi Institute, Japan | [LinkedIn](https://www.linkedin.com/in/issaku-yamada-809885102/) |
 | Jaemoon Shin | Database Center for Life Science (DBCLS), Japan | 
