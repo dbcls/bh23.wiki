@@ -12,7 +12,7 @@
 | Cyril Pommier | INRAE | 
 | Daisuke Satoh | Kamonohashi Inc. | 
 | Deepak Raveendran Unni | SIB Swiss Institute of Bioinformatics, Switzerland | [LinkedIn](https://www.linkedin.com/in/deepakunni3) |
-| Eisuke Dohi | National Center of Neurology and Psychiatry (NCNP) | (https://researchmap.jp/domy?lang=en) |
+| Eisuke Dohi | National Center of Neurology and Psychiatry (NCNP) | [researchmap](https://researchmap.jp/domy?lang=en) |
 | Erick Antezana | United Nations International Computing Center (UNICC), Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | François Belleau | Arnaud Droit Computational Laboratory (ADLab), Centre de recherche CHU de Québec, Canada | [LinkedIn](https://www.linkedin.com/in/fbelleau) |
