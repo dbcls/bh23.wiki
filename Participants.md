@@ -29,7 +29,7 @@
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | (https://labra.weso.es/) |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
 | Keiko sakuma | Database Center for Life Science (DBCLS), Japan | 
-| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [Github](https://github.com/yamaken37, https://github.com/rikenbit/WormTensor,[Github/rikenbit] https://github.com/rikenbit/WormTimeSeries) |
+| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | (https://github.com/yamaken37, https://github.com/rikenbit/WormTensor, https://github.com/rikenbit/WormTimeSeries) |
 | Kiyoko F. Aoki-Kinoshita | Glycan & Life Systems Integration Center (GaLSIC), Soka University, Japan | [LinkedIn](https://jp.linkedin.com/in/kiyokof) |
 | Kozo Nishida | Tokyo University of Agriculture and Technology | (https://www.linkedin.com/in/kozonishida/) |
 | Liisa Lado-Villar | CSC – TIETEEN TIETOTEKNIIKAN KESKUS (CSC), Finland | 
