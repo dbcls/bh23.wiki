@@ -29,7 +29,7 @@
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | https://labra.weso.es/ |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | [Linkedin](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
 | Keiko sakuma | Database Center for Life Science (DBCLS), Japan | 
-| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | (https://github.com/yamaken37, https://github.com/rikenbit/WormTensor, https://github.com/rikenbit/WormTimeSeries) |
+| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | https://github.com/yamaken37, https://github.com/rikenbit/WormTensor, https://github.com/rikenbit/WormTimeSeries |
 | Kiyoko F. Aoki-Kinoshita | Glycan & Life Systems Integration Center (GaLSIC), Soka University, Japan | [Linkedin](https://jp.linkedin.com/in/kiyokof) |
 | Kozo Nishida | Tokyo University of Agriculture and Technology | [Linkedin](https://www.linkedin.com/in/kozonishida/) |
 | Liisa Lado-Villar | CSC – TIETEEN TIETOTEKNIIKAN KESKUS (CSC), Finland | 
@@ -67,7 +67,7 @@
  | Teemu Kataja | CSC - IT Center for Science (CSC), Finland | [Linkedin](https://www.linkedin.com/in/teemu-kataja/) |
  | Terue Takatsuki | Database Center for Life Science (DBCLS), Japan | [Linkedin](https://www.linkedin.com/in/takatsuki-t-59207ba6/) |
  | Thomas Liener | - | [Linkedin](www.linkedin.com/in/thomas-liener) |
- | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [researchmap](https://researchmap.jp/ttanjo) )
+ | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [researchmap](https://researchmap.jp/ttanjo) |
  | Toshiaki Katayama | Database Center for Life Science (DBCLS), Japan | [Linkedin](https://www.linkedin.com/in/toshiakikatayama/) |
  | Toyofumi Fujiwara | Database Center for Life Science (DBCLS), Japan | https://pubcasefinder.dbcls.jp |
  | Yasunori Yamamoto | Database Center for Life Science (DBCLS), Japan | [Linkedin](https://www.linkedin.com/in/yasunoriyamamoto) |
