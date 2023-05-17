@@ -16,11 +16,11 @@
 | Erick Antezana | United Nations International Computing Center (UNICC), Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | François Belleau | Arnaud Droit Computational Laboratory (ADLab), Centre de recherche CHU de Québec, Canada | [LinkedIn](https://www.linkedin.com/in/fbelleau) |
-| Gos Micklem | University of Cambridge | (http://www.micklemlab.org) )
+| Gos Micklem | University of Cambridge | (http://www.micklemlab.org) |
 | Hidemasa Bono | Hiroshima University Genome Editing Innovation Center, Japan | 
 | Hideya Kawaji | Tokyo Metropolitan Institute of Medical Science | 
 | Hirokazu Chiba | Database Center for Life Science (DBCLS), Japan | 
-| Hiromasa Ono | Database Center for Life Science (DBCLS), Japan | (https://github.com/hiromasaono) |
+| Hiromasa Ono | Database Center for Life Science (DBCLS), Japan | [Github](https://github.com/hiromasaono) |
 | Hiromi Kanegae | NARO | [LinkedIn](https://jp.linkedin.com/in/hkanegae) |
 | Hiroshi Mori | National Institute of Genetics | (https://www.genome.id) )
 | Hirotaka Suetake | Sator, Inc. | 
@@ -29,7 +29,7 @@
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | (https://labra.weso.es/) |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
 | Keiko sakuma | Database Center for Life Science (DBCLS), Japan | 
-| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | (https://github.com/yamaken37, https://github.com/rikenbit/WormTensor, https://github.com/rikenbit/WormTimeSeries) |
+| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [Github](https://github.com/yamaken37, https://github.com/rikenbit/WormTensor,[Github/rikenbit] https://github.com/rikenbit/WormTimeSeries) |
 | Kiyoko F. Aoki-Kinoshita | Glycan & Life Systems Integration Center (GaLSIC), Soka University, Japan | [LinkedIn](https://jp.linkedin.com/in/kiyokof) |
 | Kozo Nishida | Tokyo University of Agriculture and Technology | (https://www.linkedin.com/in/kozonishida/) |
 | Liisa Lado-Villar | CSC – TIETEEN TIETOTEKNIIKAN KESKUS (CSC), Finland | 
