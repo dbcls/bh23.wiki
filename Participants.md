@@ -31,7 +31,7 @@
 | Keiko sakuma | Database Center for Life Science (DBCLS), Japan | 
 | Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | (https://github.com/yamaken37, https://github.com/rikenbit/WormTensor, https://github.com/rikenbit/WormTimeSeries) |
 | Kiyoko F. Aoki-Kinoshita | Glycan & Life Systems Integration Center (GaLSIC), Soka University, Japan | [LinkedIn](https://jp.linkedin.com/in/kiyokof) |
-| Kozo Nishida | Tokyo University of Agriculture and Technology | (https://www.linkedin.com/in/kozonishida/) |
+| Kozo Nishida | Tokyo University of Agriculture and Technology | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
 | Liisa Lado-Villar | CSC – TIETEEN TIETOTEKNIIKAN KESKUS (CSC), Finland | 
 | Manabu Ishii | Genome Analytics Japan Inc. (GAJ) | 
 | Mari T. Minowa | Database Center for Life Science(DBCLS) | 
