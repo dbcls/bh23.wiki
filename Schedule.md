@@ -8,7 +8,7 @@
     - 10:00-15:00 Talks & Warm-up session
       - Talks on essential information and sharing state-of-the-art technologies
       - Warm-up session to form hacking groups and set a goal for each group by assembling the ideas
-    - 15:30 move to the BioHackathon venue in Shodoshima island by ferry
+    - 15:30 move to the BioHackathon venue in Shodoshima island by bus and ferry
 - Mon, 26th June - Fri, 30th June
   - Hackathon at the [Olivean Shodoshima](https://olivean.com/en/)
   - 9:00 - 19:00 Hackathon
