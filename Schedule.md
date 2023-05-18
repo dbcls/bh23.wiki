@@ -24,5 +24,5 @@
   - 12:00-13:00 Lunch
   - 13:00 move to Takamatsu city by bus and ferry
     - 15:10 arrive at the Takamatsu station
-    - 15:50 arrive at the Takamatsu Airport
+    - 15:50 arrive at the Takamatsu airport
 
