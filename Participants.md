@@ -26,7 +26,7 @@
 | Hirokazu Chiba | Database Center for Life Science (DBCLS), Japan | |
 | Hiromasa Ono | Database Center for Life Science (DBCLS), Japan | [GitHub](https://github.com/hiromasaono) |
 | Hiromi Kanegae | National Agriculture and Food Research Organization (NARO), Japan | [LinkedIn](https://jp.linkedin.com/in/hkanegae) |
-| Hiroshi Masuya | RIKEN BioResource Research Center, Japan | [WWW](https://info.brc.riken.jp/) |
+| Hiroshi Masuya | RIKEN BioResource Research Center, Japan | [WWW](https://info.brc.riken.jp/en/) |
 | Hiroshi Mori | National Institute of Genetics (NIG), Japan | [WWW](https://www.genome.id) |
 | Hirotaka Suetake | Sator Inc., Japan | |
 | Issaku Yamada | The Noguchi Institute, Japan | [LinkedIn](https://www.linkedin.com/in/issaku-yamada-809885102/) |
