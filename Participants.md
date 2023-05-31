@@ -8,6 +8,7 @@
 | Alex Pico | Gladstone Institutes, UCSF, USA | [LinkedIn](https://www.linkedin.com/in/apico/) |
 | Alexander Kanitz | Biozentrum, University of Basel & Swiss Institute of Bioinformatics, Switzerland | |
 | Andra Waagmeester | Micelio, Belgium | [SCHOLIA](https://scholia.toolforge.org/author/Q19845625) |
+| Andrea Ghelfi | National Institute of Genetics (NIG), Japan | [researchmap](https://researchmap.jp/andreaghelfi) |
 | Anton Zhuravlev | PENQE Inc., Japan | |
 | Atsuko Yamaguchi | Tokyo City University, Japan | |
 | Claude Nanjo | University of Utah, USA | [LinkedIn](https://www.LinkedIn.com/in/claudenanjo) |
