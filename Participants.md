@@ -10,12 +10,12 @@
 | Andra Waagmeester | Micelio, Belgium | [SCHOLIA](https://scholia.toolforge.org/author/Q19845625) |
 | Anton Zhuravlev | PENQE Inc., Japan | |
 | Atsuko Yamaguchi | Tokyo City University, Japan | |
-| Claude Nanjo | University of Utah, USA | https://www.LinkedIn.com/in/claudenanjo |
+| Claude Nanjo | University of Utah, USA | [LinkedIn](https://www.LinkedIn.com/in/claudenanjo) |
 | Cyril Pommier | INRAE, France | |
 | Daisuke Satoh | Kamonohashi Inc., Japan | |
 | Deepak Raveendran Unni | SIB Swiss Institute of Bioinformatics, Switzerland | [LinkedIn](https://www.linkedin.com/in/deepakunni3) |
 | Eisuke Dohi | National Center of Neurology and Psychiatry (NCNP), Japan | [researchmap](https://researchmap.jp/domy?lang=en) |
-| Eric Gordon Prud'hommeaux | Janeiro Digital, France | https://uu3.org/People/Eric/ |
+| Eric Gordon Prud'hommeaux | Janeiro Digital, France | [WWW](https://uu3.org/People/Eric/) |
 | Erick Antezana | United Nations International Computing Center (UNICC), Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Erik Garrison | Biozentrum, University of Tennessee Health Science Center, USA | |
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
@@ -26,7 +26,7 @@
 | Hirokazu Chiba | Database Center for Life Science (DBCLS), Japan | |
 | Hiromasa Ono | Database Center for Life Science (DBCLS), Japan | [GitHub](https://github.com/hiromasaono) |
 | Hiromi Kanegae | National Agriculture and Food Research Organization (NARO), Japan | [LinkedIn](https://jp.linkedin.com/in/hkanegae) |
-| Hiroshi Masuya | RIKEN BioResource Research Center, Japan | https://info.brc.riken.jp/ |
+| Hiroshi Masuya | RIKEN BioResource Research Center, Japan | [WWW](https://info.brc.riken.jp/) |
 | Hiroshi Mori | National Institute of Genetics (NIG), Japan | [WWW](https://www.genome.id) |
 | Hirotaka Suetake | Sator Inc., Japan | |
 | Issaku Yamada | The Noguchi Institute, Japan | [LinkedIn](https://www.linkedin.com/in/issaku-yamada-809885102/) |
@@ -49,7 +49,7 @@
 | Mayumi Kamada | Kyoto University, Japan | |
 | Michael Robin Crusoe | ELIXIR Germany | [ORCiD](https://orcid.org/0000-0002-2961-9670) |
 | Moses Njagi Mwaniki | University of Pisa (UniPi), Italy | [LinkedIn](https://www.linkedin.com/in/urbanslug/) |
-| Naoshi Koide | Protein Data Bank Japan (PDBj), Japan | https://researchmap.jp/naoshikoide |
+| Naoshi Koide | Protein Data Bank Japan (PDBj), Japan | [researchmap](https://researchmap.jp/naoshikoide) |
 | Naoya Oishi | Dogrun Inc., Japan | |
 | Nishad Thalhath | IMS, RIKEN, Japan | [ORCiD](https://orcid.org/0000-0001-9845-9714) |
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS), Japan | |
