@@ -76,7 +76,7 @@
  | Tazro Ohta | Institute for Advanced Academic Research, Chiba University, Japan | [GitHub](https://github.com/inutano) |
  | Teemu Kataja | CSC - IT Center for Science (CSC), Finland | [LinkedIn](https://www.linkedin.com/in/teemu-kataja/) |
  | Terue Takatsuki | Database Center for Life Science (DBCLS), Japan | [LinkedIn](https://www.linkedin.com/in/takatsuki-t-59207ba6/) |
- | Thomas Liener | - | [LinkedIn](www.linkedin.com/in/thomas-liener) |
+ | Thomas Liener | - | [LinkedIn](https://www.linkedin.com/in/thomas-liener) |
  | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [researchmap](https://researchmap.jp/ttanjo) |
  | Toshiaki Katayama | Database Center for Life Science (DBCLS), Japan | [LinkedIn](https://www.linkedin.com/in/toshiakikatayama/) |
  | Toyofumi Fujiwara | Database Center for Life Science (DBCLS), Japan | [WWW](https://pubcasefinder.dbcls.jp) |
