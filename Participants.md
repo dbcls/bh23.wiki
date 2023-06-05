@@ -50,7 +50,7 @@
 | Mayumi Kamada | Kyoto University, Japan | |
 | Michael Robin Crusoe | ELIXIR Germany | [ORCiD](https://orcid.org/0000-0002-2961-9670) |
 | Moses Njagi Mwaniki | University of Pisa (UniPi), Italy | [LinkedIn](https://www.linkedin.com/in/urbanslug/) |
-| Naoshi Koide | Protein Data Bank Japan (PDBj), Japan | [researchmap](https://researchmap.jp/naoshikoide) |
+| Naoshi Koide | Osaka university | [researchmap](https://researchmap.jp/naoshikoide) |
 | Naoya Oishi | Dogrun Inc., Japan | |
 | Nishad Thalhath | IMS, RIKEN, Japan | [ORCiD](https://orcid.org/0000-0001-9845-9714) |
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS), Japan | |
