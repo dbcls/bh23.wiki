@@ -46,7 +46,7 @@
 | Maria de los Angeles Gomez Castillo | Computational Advances in Structural Biology, Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/mariagomez-c/) |
 | Masaaki Matsubara | The Noguchi Institute, Japan | |
 | Masaki Fukui | Sator Inc., Japan | |
-| Masashi Yokochi | Osaka university, Japan | |
+| Masashi Yokochi | Protein Data Bank Japan (PDBj) | |
 | Mayumi Kamada | Kyoto University, Japan | |
 | Michael Robin Crusoe | ELIXIR Germany | [ORCiD](https://orcid.org/0000-0002-2961-9670) |
 | Moses Njagi Mwaniki | University of Pisa (UniPi), Italy | [LinkedIn](https://www.linkedin.com/in/urbanslug/) |
