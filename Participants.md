@@ -86,4 +86,5 @@
  | Yosuke Kawai | National Center for Global Health and Medicine (NCGM), Japan | [WWW](https://scholar.google.co.jp/citations?hl=ja&user=Iu9AFEcAAAAJ) |
  | Yui Asano | Swallow Design Studio, Japan | |
  | Yuichi Shiraishi | National Cancer Center Research Institute, Japan | [GitHub](https://friend1ws.github.io/) |
+ | Yuji Kohara | Database Center for Life Science (DBCLS), Japan | |
  | Yuki Moriya | Database Center for Life Science (DBCLS), Japan | |
